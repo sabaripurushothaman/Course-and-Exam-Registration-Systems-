@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040352
+# Name: P.S.SABARI
+# Date: 30.11.2026
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="1107" height="907" alt="Screenshot 2026-10-23 112451" src="https://github.com/user-attachments/assets/1dae3dce-b33c-4241-9cd2-9f557c79a8c2" />
 
 
 
@@ -59,9 +60,11 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1126" height="827" alt="image" src="https://github.com/user-attachments/assets/63dbdeab-4333-40b9-a094-fb04a54e0655" />
 
 
-# COMMUNICTION DIAGRAM:
+
+# COMMUNICATION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
@@ -83,6 +86,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1116" height="775" alt="image" src="https://github.com/user-attachments/assets/1a58fd3a-d389-4c02-8d6b-3557ce71183f" />
 
 
 # ACTIVITY DIAGRAM:
@@ -98,6 +102,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1337" height="965" alt="image" src="https://github.com/user-attachments/assets/74d433fd-c53e-4776-aa28-fb044c954337" />
 
 
 
@@ -118,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1303" height="946" alt="image" src="https://github.com/user-attachments/assets/d1f4b5e9-ecd2-4528-b02c-718991c85275" />
 
 
 
